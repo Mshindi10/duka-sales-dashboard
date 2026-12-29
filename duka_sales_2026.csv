@@ -1,0 +1,613 @@
+SaleID,Date,Branch,Product,Category,Quantity,UnitCost,UnitPrice,Payment
+S0001,2026-03-19,Nairobi,Bar soap,Household,11,130,165,M-Pesa
+S0002,2026-10-02,Nyeri,Sugar 1kg,Food,6,150,175,Cash
+S0003,2026-09-17,Nyeri,Maize flour 2kg,Food,1,160,190,M-Pesa
+S0004,2026-08-03,Nyeri,Detergent 500g,Household,4,140,180,M-Pesa
+S0005,2026-01-31,Nyeri,Detergent 500g,Household,4,140,180,Cash
+S0006,2026-10-23,Nairobi,Maize flour 2kg,Food,1,160,190,M-Pesa
+S0007,2026-10-13,Nyeri,Maize flour 2kg,Food,5,160,190,
+S0008,2026-10-04,Nyeri,Cooking oil 1L,Food,10,260,310,M-Pesa
+S0009,2026-02-22,Nyeri,Cooking oil 1L,Food,6,260,310,M-Pesa
+S0010,2026-10-16,Nyeri,Sugar 1kg,Food,10,150,175,M-Pesa
+S0011,2026-12-15,Nairobi,Exercise book,Stationery,6,35,50,M-Pesa
+S0012,2026-07-05,Nairobi,Exercise book,Stationery,4,35,50,M-Pesa
+S0013,2026-02-11,Nairobi,Milk 500ml,Drinks,9,52,65,M-Pesa
+S0014,2026-08-18,Nairobi,Bar soap,Household,10,130,165,M-Pesa
+S0015,2026-09-20,Nairobi,Sugar 1kg,Food,3,150,175,M-Pesa
+S0016,2026-09-08,Nairobi,Cooking oil 1L,Food,1,260,310,Cash
+S0017,2026-10-13,Nairobi,Sugar 1kg,Food,6,150,175,Cash
+S0018,2026-11-01,Nairobi,Bar soap,Household,10,130,165,M-Pesa
+S0019,2026-02-17,Nairobi,Sugar 1kg,Food,8,150,175,Cash
+S0020,2026-02-01,Nairobi,Sugar 1kg,Food,11,150,175,Cash
+S0021,2026-05-26,Nairobi,Exercise book,Stationery,11,35,50,M-Pesa
+S0022,2026-08-25,Nairobi,Maize flour 2kg,Food,3,160,190,Cash
+S0023,2026-09-10,Nyeri,Sugar 1kg,Food,4,150,175,M-Pesa
+S0024,2026-05-07,Nairobi,Cooking oil 1L,Food,7,260,310,M-Pesa
+S0024,2026-05-07,Nairobi,Cooking oil 1L,Food,7,260,310,M-Pesa
+S0025,2026-03-27,Nairobi,Sugar 1kg,Food,7,150,175,Cash
+S0026,2026-03-12,Nairobi,Soda 500ml,Drinks,9,55,70,M-Pesa
+S0027,2026-07-03,Nairobi,Detergent 500g,Household,4,140,180,M-Pesa
+S0028,2026-04-01,Nyeri,Sugar 1kg,Food,4,150,175,Cash
+S0029,2026-01-07,Nairobi,Milk 500ml,Drinks,10,52,65,M-Pesa
+S0030,2026-05-25,Nyeri,Soda 500ml,Drinks,3,55,70,M-Pesa
+S0031,2026-11-09,Nairobi,Bar soap,Household,3,130,165,Cash
+S0032,2026-08-22,Nairobi,Maize flour 2kg,Food,7,160,190,M-Pesa
+S0033,2026-02-23,Nairobi,Detergent 500g,Household,11,140,180,M-Pesa
+S0034,2026-04-08,Nyeri,Maize flour 2kg,Food,4,160,190,M-Pesa
+S0035,2026-02-26,Nairobi,Cooking oil 1L,Food,10,260,310,M-Pesa
+S0036,2026-01-01,Nyeri,Sugar 1kg,Food,9,150,175,M-Pesa
+S0037,2026-11-11,Nyeri,Bar soap,Household,2,130,165,M-Pesa
+S0038,2026-03-18,Nairobi,Detergent 500g,Household,6,140,180,Cash
+S0039,2026-08-31,nairobi,Bar soap,Household,2,130,165,M-Pesa
+S0040,2026-09-03,Nairobi,Exercise book,Stationery,5,35,50,M-Pesa
+S0041,2026-02-22,Nairobi,Cooking oil 1L,Food,12,260,310,M-Pesa
+S0042,2026-12-21,Nyeri,Exercise book,Stationery,9,35,50,M-Pesa
+S0043,2026-09-28,Nairobi,Milk 500ml,Drinks,3,52,65,Cash
+S0044,2026-09-28,Nairobi ,Maize flour 2kg,Food,11,160,190,M-Pesa
+S0045,2026-09-23,Nairobi,Soda 500ml,Drinks,3,55,70,M-Pesa
+S0046,2026-09-30,Nairobi,Milk 500ml,Drinks,11,52,65,M-Pesa
+S0047,2026-05-03,Nairobi,Milk 500ml,Drinks,12,52,65,M-Pesa
+S0048,2026-09-23,Nairobi,Milk 500ml,Drinks,6,52,65,Cash
+S0049,2026-01-15,NYERI,Maize flour 2kg,Food,8,160,190,M-Pesa
+S0050,2026-12-21,Nairobi,Milk 500ml,Drinks,8,52,65,Cash
+S0051,2026-07-06,Nyeri,Bar soap,Household,4,130,165,M-Pesa
+S0052,2026-08-29,Nyeri,Milk 500ml,Drinks,6,52,65,M-Pesa
+S0053,2026-11-16,Nyeri,Exercise book,Stationery,8,35,50,Cash
+S0054,2026-11-26,Nyeri,Bar soap,Household,11,130,165,M-Pesa
+S0055,2026-04-13,Nairobi,Detergent 500g,Household,3,140,180,M-Pesa
+S0056,2026-02-14,NYERI,Bar soap,Household,8,130,165,M-Pesa
+S0057,2026-03-23,Nyeri,Sugar 1kg,Food,3,150,175,M-Pesa
+S0058,2026-10-30,Nairobi,Cooking oil 1L,Food,11,260,310,M-Pesa
+S0059,2026-12-03,Nairobi,Exercise book,Stationery,3,35,50,Cash
+S0060,2026-01-11,Nyeri,Cooking oil 1L,Food,12,260,310,Cash
+S0061,2026-09-27,Nyeri,Sugar 1kg,Food,7,150,175,M-Pesa
+S0062,2026-01-15,Nairobi,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0063,2026-10-28,Nairobi,Milk 500ml,Drinks,5,52,65,Cash
+S0064,2026-03-09,Nyeri,Detergent 500g,Household,12,140,180,M-Pesa
+S0065,2026-12-06,Nairobi,Exercise book,Stationery,9,35,50,M-Pesa
+S0066,2026-09-26,Nyeri,Cooking oil 1L,Food,8,260,310,M-Pesa
+S0067,2026-03-18,Nyeri,Maize flour 2kg,Food,3,160,190,M-Pesa
+S0067,2026-03-18,Nyeri,Maize flour 2kg,Food,3,160,190,M-Pesa
+S0068,2026-10-12,Nyeri,Sugar 1kg,Food,6,150,175,Cash
+S0069,2026-02-24,Nyeri,Exercise book,Stationery,4,35,50,M-Pesa
+S0070,2026-01-22,Nyeri,Soda 500ml,Drinks,9,55,70,M-Pesa
+S0071,2026-02-02,Nairobi,Maize flour 2kg,Food,6,160,190,Cash
+S0072,2026-12-21,Nairobi,Milk 500ml,Drinks,8,52,65,Cash
+S0073,2026-09-17,Nyeri,Exercise book,Stationery,12,35,50,Cash
+S0074,2026-10-14,Nyeri,Soda 500ml,Drinks,8,55,70,M-Pesa
+S0075,2026-03-04,Nairobi,Detergent 500g,Household,8,140,180,M-Pesa
+S0076,2026-12-10,Nyeri,Sugar 1kg,Food,7,150,175,M-Pesa
+S0077,2026-12-09,Nairobi,Milk 500ml,Drinks,2,52,65,M-Pesa
+S0078,2026-03-15,Nairobi,Bar soap,Household,3,130,165,M-Pesa
+S0079,2026-02-18,Nairobi,Milk 500ml,Drinks,8,52,65,M-Pesa
+S0080,2026-03-24,Nairobi,Milk 500ml,Drinks,9,52,65,M-Pesa
+S0081,2026-08-04,Nyeri,Bar soap,Household,6,130,165,M-Pesa
+S0082,2026-07-07,Nyeri,Sugar 1kg,Food,6,150,175,Cash
+S0083,2026-08-14,Nyeri,Exercise book,Stationery,7,35,50,M-Pesa
+S0084,2026-09-20,Nyeri,Soda 500ml,Drinks,2,55,70,M-Pesa
+S0085,2026-02-13,Nairobi,Sugar 1kg,Food,5,150,175,M-Pesa
+S0086,2026-05-19,Nyeri,Cooking oil 1L,Food,7,260,310,Cash
+S0087,2026-07-27,Nyeri,Soda 500ml,Drinks,9,55,70,Cash
+S0088,2026-12-25,Nairobi,Exercise book,Stationery,2,35,50,M-Pesa
+S0089,2026-12-19,Nairobi ,Maize flour 2kg,Food,7,160,190,M-Pesa
+S0090,2026-01-09,Nyeri,Soda 500ml,Drinks,5,55,70,M-Pesa
+S0091,2026-02-04,Nairobi,Milk 500ml,Drinks,2,52,65,M-Pesa
+S0092,2026-06-23,Nairobi,Maize flour 2kg,Food,5,160,190,Cash
+S0093,2026-01-23,Nairobi ,Cooking oil 1L,Food,2,260,310,M-Pesa
+S0094,2026-01-26,Nyeri,Soda 500ml,Drinks,4,55,70,M-Pesa
+S0095,2026-09-29,Nyeri,Soda 500ml,Drinks,5,55,70,
+S0096,2026-05-19,Nairobi,Cooking oil 1L,Food,1,260,310,M-Pesa
+S0097,2026-01-08,Nyeri,Maize flour 2kg,Food,12,160,190,Cash
+S0098,2026-09-21,Nairobi,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0099,2026-12-04,Nairobi,Sugar 1kg,Food,11,150,175,M-Pesa
+S0100,2026-09-17,Nairobi,Detergent 500g,Household,12,140,180,M-Pesa
+S0101,2026-06-25,Nyeri,Milk 500ml,Drinks,12,52,65,Cash
+S0102,2026-07-27,Nairobi,Cooking oil 1L,Food,1,260,310,M-Pesa
+S0103,2026-02-06,Nairobi,Maize flour 2kg,Food,7,160,190,M-Pesa
+S0104,2026-02-13,Nairobi,Maize flour 2kg,Food,9,160,190,Cash
+S0105,2026-11-03,Nyeri,Soda 500ml,Drinks,12,55,70,M-Pesa
+S0106,2026-08-24,Nyeri,Maize flour 2kg,Food,3,160,190,M-Pesa
+S0107,2026-01-02,Nairobi,Exercise book,Stationery,6,35,50,M-Pesa
+S0108,2026-05-06,Nyeri,Bar soap,Household,5,130,165,M-Pesa
+S0109,2026-04-04,Nyeri,Bar soap,Household,6,130,165,M-Pesa
+S0110,2026-09-01,Nairobi,Sugar 1kg,Food,9,150,175,Cash
+S0111,2026-05-08,Nyeri,Milk 500ml,Drinks,2,52,65,M-Pesa
+S0112,2026-03-15,Nairobi,Sugar 1kg,Food,10,150,175,M-Pesa
+S0113,2026-01-12,Nairobi,Detergent 500g,Household,5,140,180,Cash
+S0114,2026-02-13,Nairobi ,Milk 500ml,Drinks,11,52,65,Cash
+S0115,2026-06-16,Nairobi,Detergent 500g,Household,3,140,180,M-Pesa
+S0116,2026-01-23,Nairobi,Cooking oil 1L,Food,12,260,310,Cash
+S0117,2026-09-26,Nyeri,Cooking oil 1L,Food,11,260,310,Cash
+S0118,2026-02-13,Nyeri,Milk 500ml,Drinks,1,52,65,M-Pesa
+S0119,2026-02-23,Nairobi,Bar soap,Household,8,130,165,Cash
+S0120,2026-11-18,Nyeri,Maize flour 2kg,Food,11,160,190,Cash
+S0121,2026-09-08,Nairobi,Milk 500ml,Drinks,1,52,65,M-Pesa
+S0122,2026-09-15,Nyeri,Sugar 1kg,Food,11,150,175,Cash
+S0123,2026-08-31,Nairobi,Sugar 1kg,Food,2,150,175,M-Pesa
+S0124,2026-04-16,Nyeri,Milk 500ml,Drinks,12,52,65,Cash
+S0125,2026-09-10,Nairobi,Exercise book,Stationery,2,35,50,M-Pesa
+S0126,2026-01-24,Nyeri,Soda 500ml,Drinks,2,55,70,Cash
+S0127,2026-06-19,Nairobi,Cooking oil 1L,Food,11,260,310,Cash
+S0128,2026-11-15,Nyeri,Soda 500ml,Drinks,1,55,70,M-Pesa
+S0129,2026-09-06,Nairobi,Maize flour 2kg,Food,11,160,190,M-Pesa
+S0130,2026-12-12,Nairobi,Milk 500ml,Drinks,5,52,65,Cash
+S0131,2026-08-26,Nairobi,Soda 500ml,Drinks,8,55,70,M-Pesa
+S0132,2026-06-09,Nyeri,Milk 500ml,Drinks,8,52,65,M-Pesa
+S0133,2026-08-23,Nyeri,Soda 500ml,Drinks,9,55,70,M-Pesa
+S0134,2026-07-18,Nyeri,Soda 500ml,Drinks,4,55,70,M-Pesa
+S0135,2026-03-14,Nairobi,Sugar 1kg,Food,6,150,175,M-Pesa
+S0136,2026-02-27,Nairobi,Soda 500ml,Drinks,4,55,70,M-Pesa
+S0137,2026-07-21,Nyeri,Exercise book,Stationery,3,35,50,
+S0138,2026-12-15,Nairobi,Exercise book,Stationery,7,35,50,M-Pesa
+S0139,2026-08-02,Nairobi,Cooking oil 1L,Food,7,260,310,M-Pesa
+S0140,2026-06-19,Nyeri,Sugar 1kg,Food,6,150,175,
+S0141,2026-03-03,Nyeri,Detergent 500g,Household,12,140,180,
+S0142,2026-05-10,Nairobi,Soda 500ml,Drinks,2,55,70,M-Pesa
+S0143,2026-10-29,Nyeri,Detergent 500g,Household,6,140,180,M-Pesa
+S0144,2026-01-25,Nairobi,Soda 500ml,Drinks,2,55,70,M-Pesa
+S0145,2026-11-22,Nyeri,Soda 500ml,Drinks,4,55,70,M-Pesa
+S0146,2026-09-19,Nairobi,Detergent 500g,Household,4,140,180,M-Pesa
+S0147,2026-01-15,Nairobi,Detergent 500g,Household,9,140,180,Cash
+S0148,2026-02-11,Nyeri,Milk 500ml,Drinks,12,52,65,M-Pesa
+S0149,2026-11-11,Nyeri,Exercise book,Stationery,11,35,50,M-Pesa
+S0150,2026-01-26,Nyeri,Exercise book,Stationery,3,35,50,M-Pesa
+S0151,2026-06-25,Nairobi,Detergent 500g,Household,5,140,180,M-Pesa
+S0152,2026-07-27,Nyeri,Soda 500ml,Drinks,5,55,70,M-Pesa
+S0153,2026-03-03,Nyeri,Detergent 500g,Household,11,140,180,M-Pesa
+S0154,2026-04-17,Nairobi,Sugar 1kg,Food,9,150,175,M-Pesa
+S0155,2026-06-20,Nairobi,Exercise book,Stationery,7,35,50,M-Pesa
+S0156,2026-05-05,Nyeri,Milk 500ml,Drinks,3,52,65,M-Pesa
+S0157,2026-06-13,Nyeri,Sugar 1kg,Food,6,150,175,M-Pesa
+S0158,2026-01-11,Nairobi,Milk 500ml,Drinks,7,52,65,M-Pesa
+S0159,2026-07-12,Nairobi,Milk 500ml,Drinks,6,52,65,M-Pesa
+S0160,2026-05-23,Nairobi,Exercise book,Stationery,3,35,50,Cash
+S0161,2026-02-17,Nairobi,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0162,2026-11-27,Nairobi,Detergent 500g,Household,7,140,180,M-Pesa
+S0163,2026-03-07,Nyeri,Maize flour 2kg,Food,7,160,190,Cash
+S0164,2026-10-28,Nairobi,Exercise book,Stationery,1,35,50,M-Pesa
+S0165,2026-09-28,Nairobi,Detergent 500g,Household,8,140,180,M-Pesa
+S0166,2026-04-25,Nyeri,Sugar 1kg,Food,3,150,175,Cash
+S0166,2026-04-25,Nyeri,Sugar 1kg,Food,3,150,175,Cash
+S0167,2026-12-25,Nairobi,Sugar 1kg,Food,2,150,175,Cash
+S0168,2026-01-01,Nyeri,Maize flour 2kg,Food,4,160,190,Cash
+S0169,2026-11-27,Nairobi,Maize flour 2kg,Food,3,160,190,Cash
+S0170,2026-09-28,Nairobi,Soda 500ml,Drinks,12,55,70,M-Pesa
+S0171,2026-02-06,Nairobi,Sugar 1kg,Food,9,150,175,Cash
+S0172,2026-07-18,Nairobi,Milk 500ml,Drinks,4,52,65,Cash
+S0173,2026-01-06,Nairobi,Maize flour 2kg,Food,8,160,190,M-Pesa
+S0174,2026-11-27,Nyeri,Bar soap,Household,8,130,165,Cash
+S0175,2026-10-08,Nyeri,Milk 500ml,Drinks,1,52,65,M-Pesa
+S0176,2026-01-29,Nyeri,Soda 500ml,Drinks,4,55,70,M-Pesa
+S0177,2026-02-11,Nairobi,Detergent 500g,Household,4,140,180,Cash
+S0178,2026-07-09,Nyeri,Detergent 500g,Household,8,140,180,M-Pesa
+S0179,2026-08-04,Nairobi,Bar soap,Household,11,130,165,M-Pesa
+S0180,2026-01-04,Nairobi,Milk 500ml,Drinks,12,52,65,Cash
+S0181,2026-04-16,Nairobi,Sugar 1kg,Food,4,150,175,M-Pesa
+S0182,2026-04-29,Nairobi,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0183,2026-02-25,Nairobi,Soda 500ml,Drinks,10,55,70,M-Pesa
+S0184,2026-09-06,Nairobi,Milk 500ml,Drinks,11,52,65,M-Pesa
+S0185,2026-07-21,Nyeri,Cooking oil 1L,Food,4,260,310,M-Pesa
+S0186,2026-08-01,Nyeri,Cooking oil 1L,Food,12,260,310,M-Pesa
+S0187,2026-07-21,Nairobi,Cooking oil 1L,Food,12,260,310,M-Pesa
+S0188,2026-02-10,Nyeri,Sugar 1kg,Food,6,150,175,M-Pesa
+S0189,2026-12-01,Nairobi,Cooking oil 1L,Food,1,260,310,M-Pesa
+S0190,2026-07-11,Nairobi,Detergent 500g,Household,8,140,180,M-Pesa
+S0191,2026-01-02,Nyeri,Sugar 1kg,Food,5,150,175,M-Pesa
+S0192,2026-08-04,Nyeri,Bar soap,Household,9,130,165,M-Pesa
+S0193,2026-07-02,Nairobi,Detergent 500g,Household,7,140,180,M-Pesa
+S0194,2026-12-28,Nairobi,Maize flour 2kg,Food,4,160,190,M-Pesa
+S0195,2026-04-09,Nairobi,Exercise book,Stationery,6,35,50,Cash
+S0196,2026-01-16,Nairobi,Exercise book,Stationery,4,35,50,Cash
+S0197,2026-01-21,Nairobi,Detergent 500g,Household,1,140,180,M-Pesa
+S0198,2026-02-01,Nairobi,Sugar 1kg,Food,4,150,175,Cash
+S0199,2026-11-07,Nairobi,Sugar 1kg,Food,6,150,175,M-Pesa
+S0200,2026-11-12,Nyeri,Bar soap,Household,5,130,165,Cash
+S0201,2026-05-22,Nairobi,Bar soap,Household,1,130,165,Cash
+S0202,2026-01-13,Nyeri,Sugar 1kg,Food,2,150,175,M-Pesa
+S0202,2026-01-13,Nyeri,Sugar 1kg,Food,2,150,175,M-Pesa
+S0203,2026-07-17,Nairobi,Exercise book,Stationery,7,35,50,M-Pesa
+S0204,2026-09-12,Nyeri,Cooking oil 1L,Food,1,260,310,Cash
+S0205,2026-12-21,Nyeri,Soda 500ml,Drinks,10,55,70,M-Pesa
+S0206,2026-06-13,Nairobi,Bar soap,Household,6,130,165,Cash
+S0207,2026-09-20,Nyeri,Sugar 1kg,Food,7,150,175,
+S0208,2026-07-28,Nyeri,Milk 500ml,Drinks,11,52,65,M-Pesa
+S0209,2026-10-10,Nairobi,Exercise book,Stationery,3,35,50,M-Pesa
+S0210,2026-02-06,Nairobi,Sugar 1kg,Food,10,150,175,M-Pesa
+S0211,2026-02-19,Nairobi,Milk 500ml,Drinks,8,52,65,Cash
+S0212,2026-03-30,Nyeri,Exercise book,Stationery,3,35,50,M-Pesa
+S0213,2026-11-14,Nyeri,Exercise book,Stationery,12,35,50,Cash
+S0214,2026-05-31,Nairobi,Sugar 1kg,Food,5,150,175,Cash
+S0215,2026-07-10,Nairobi,Soda 500ml,Drinks,12,55,70,M-Pesa
+S0216,2026-08-13,nairobi,Milk 500ml,Drinks,3,52,65,M-Pesa
+S0217,2026-03-20,Nairobi,Milk 500ml,Drinks,10,52,65,M-Pesa
+S0218,2026-02-03,Nairobi,Bar soap,Household,5,130,165,M-Pesa
+S0219,2026-11-29,Nyeri,Milk 500ml,Drinks,11,52,65,M-Pesa
+S0220,2026-02-22,Nyeri,Maize flour 2kg,Food,8,160,190,M-Pesa
+S0221,2026-07-11,Nyeri,Exercise book,Stationery,5,35,50,M-Pesa
+S0222,2026-01-26,Nyeri,Sugar 1kg,Food,10,150,175,Cash
+S0223,2026-02-08,Nairobi,Milk 500ml,Drinks,9,52,65,M-Pesa
+S0224,2026-11-05,Nairobi,Exercise book,Stationery,11,35,50,M-Pesa
+S0225,2026-11-23,Nairobi,Sugar 1kg,Food,4,150,175,M-Pesa
+S0226,2026-06-24,Nyeri,Bar soap,Household,1,130,165,M-Pesa
+S0227,2026-01-20,nairobi,Soda 500ml,Drinks,1,55,70,M-Pesa
+S0228,2026-12-14,Nairobi,Detergent 500g,Household,3,140,180,Cash
+S0229,2026-02-09,Nyeri,Soda 500ml,Drinks,1,55,70,M-Pesa
+S0230,2026-02-02,Nairobi,Exercise book,Stationery,2,35,50,M-Pesa
+S0231,2026-11-24,Nyeri,Cooking oil 1L,Food,11,260,310,M-Pesa
+S0232,2026-12-23,Nairobi,Detergent 500g,Household,7,140,180,M-Pesa
+S0233,2026-08-02,Nyeri,Soda 500ml,Drinks,5,55,70,Cash
+S0234,2026-08-01,Nairobi,Bar soap,Household,1,130,165,M-Pesa
+S0235,2026-07-20,Nairobi,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0236,2026-03-22,Nairobi,Detergent 500g,Household,2,140,180,M-Pesa
+S0237,2026-10-23,Nairobi,Detergent 500g,Household,8,140,180,M-Pesa
+S0238,2026-01-08,Nyeri,Cooking oil 1L,Food,9,260,310,M-Pesa
+S0239,2026-02-15,Nairobi,Detergent 500g,Household,12,140,180,Cash
+S0240,2026-03-16,Nairobi,Cooking oil 1L,Food,5,260,310,M-Pesa
+S0241,2026-02-04,Nyeri,Cooking oil 1L,Food,7,260,310,M-Pesa
+S0242,2026-06-04,Nyeri,Milk 500ml,Drinks,1,52,65,M-Pesa
+S0243,2026-01-28,Nairobi,Bar soap,Household,2,130,165,Cash
+S0244,2026-11-24,Nyeri,Cooking oil 1L,Food,10,260,310,
+S0245,2026-08-31,Nyeri,Milk 500ml,Drinks,10,52,65,M-Pesa
+S0246,2026-07-24,Nyeri,Maize flour 2kg,Food,7,160,190,M-Pesa
+S0247,2026-03-18,Nyeri,Sugar 1kg,Food,12,150,175,M-Pesa
+S0248,2026-10-15,Nyeri,Maize flour 2kg,Food,11,160,190,
+S0249,2026-07-19,Nairobi,Sugar 1kg,Food,9,150,175,Cash
+S0250,2026-11-29,Nairobi,Soda 500ml,Drinks,5,55,70,Cash
+S0251,2026-08-06,Nairobi ,Milk 500ml,Drinks,11,52,65,M-Pesa
+S0252,2026-09-15,Nairobi,Exercise book,Stationery,3,35,50,M-Pesa
+S0253,2026-11-13,Nairobi,Maize flour 2kg,Food,8,160,190,M-Pesa
+S0254,2026-11-13,Nairobi,Exercise book,Stationery,3,35,50,M-Pesa
+S0255,2026-02-24,Nyeri,Detergent 500g,Household,3,140,180,M-Pesa
+S0256,2026-07-07,Nyeri,Detergent 500g,Household,8,140,180,Cash
+S0257,2026-01-21,Nyeri,Maize flour 2kg,Food,2,160,190,Cash
+S0258,2026-09-19,Nyeri,Bar soap,Household,1,130,165,Cash
+S0259,2026-12-01,Nyeri,Detergent 500g,Household,1,140,180,M-Pesa
+S0260,2026-04-10,Nyeri,Sugar 1kg,Food,8,150,175,M-Pesa
+S0261,2026-12-18,Nyeri,Cooking oil 1L,Food,2,260,310,M-Pesa
+S0262,2026-03-23,Nairobi,Soda 500ml,Drinks,10,55,70,M-Pesa
+S0263,2026-03-15,Nairobi,Exercise book,Stationery,9,35,50,M-Pesa
+S0264,2026-10-31,Nairobi,Milk 500ml,Drinks,10,52,65,Cash
+S0265,2026-06-13,Nairobi,Milk 500ml,Drinks,1,52,65,M-Pesa
+S0266,2026-07-26,Nyeri,Cooking oil 1L,Food,11,260,310,M-Pesa
+S0267,2026-07-12,Nyeri,Bar soap,Household,5,130,165,M-Pesa
+S0268,2026-11-22,Nairobi,Maize flour 2kg,Food,8,160,190,Cash
+S0269,2026-05-10,Nairobi,Sugar 1kg,Food,12,150,175,M-Pesa
+S0270,2026-07-12,Nairobi,Soda 500ml,Drinks,10,55,70,M-Pesa
+S0271,2026-06-19,Nyeri,Bar soap,Household,8,130,165,M-Pesa
+S0272,2026-11-12,Nyeri,Cooking oil 1L,Food,5,260,310,Cash
+S0273,2026-06-08,Nairobi,Soda 500ml,Drinks,12,55,70,M-Pesa
+S0274,2026-04-24,Nyeri,Maize flour 2kg,Food,5,160,190,Cash
+S0275,2026-08-02,Nairobi,Detergent 500g,Household,1,140,180,M-Pesa
+S0276,2026-04-27,Nyeri,Exercise book,Stationery,1,35,50,M-Pesa
+S0277,2026-10-18,Nairobi,Maize flour 2kg,Food,5,160,190,M-Pesa
+S0278,2026-10-01,Nyeri,Bar soap,Household,7,130,165,Cash
+S0279,2026-10-29,Nyeri,Soda 500ml,Drinks,4,55,70,M-Pesa
+S0280,2026-03-23,Nyeri,Exercise book,Stationery,1,35,50,M-Pesa
+S0281,2026-08-19,Nyeri,Cooking oil 1L,Food,2,260,310,Cash
+S0282,2026-12-07,Nairobi,Cooking oil 1L,Food,7,260,310,M-Pesa
+S0283,2026-01-29,Nairobi,Maize flour 2kg,Food,10,160,190,Cash
+S0284,2026-11-05,Nairobi,Exercise book,Stationery,4,35,50,M-Pesa
+S0285,2026-01-23,Nyeri,Maize flour 2kg,Food,9,160,190,M-Pesa
+S0286,2026-04-06,Nyeri,Detergent 500g,Household,3,140,180,M-Pesa
+S0287,2026-01-07,Nyeri,Sugar 1kg,Food,3,150,175,M-Pesa
+S0288,2026-09-23,Nairobi ,Milk 500ml,Drinks,10,52,65,M-Pesa
+S0289,2026-02-02,Nairobi,Soda 500ml,Drinks,11,55,70,M-Pesa
+S0290,2026-10-03,Nyeri,Exercise book,Stationery,7,35,50,M-Pesa
+S0291,2026-02-11,Nairobi,Exercise book,Stationery,3,35,50,M-Pesa
+S0292,2026-05-14,Nyeri,Sugar 1kg,Food,11,150,175,M-Pesa
+S0293,2026-06-21,Nairobi,Sugar 1kg,Food,12,150,175,M-Pesa
+S0294,2026-11-22,Nairobi ,Soda 500ml,Drinks,11,55,70,Cash
+S0295,2026-06-01,Nyeri,Soda 500ml,Drinks,2,55,70,Cash
+S0296,2026-03-28,Nairobi,Maize flour 2kg,Food,4,160,190,Cash
+S0297,2026-03-23,Nairobi,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0298,2026-11-04,Nyeri,Bar soap,Household,7,130,165,Cash
+S0299,2026-08-30,Nyeri,Exercise book,Stationery,1,35,50,M-Pesa
+S0300,2026-10-20,Nairobi,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0301,2026-10-17,Nyeri,Sugar 1kg,Food,3,150,175,M-Pesa
+S0302,2026-02-27,Nyeri,Maize flour 2kg,Food,10,160,190,M-Pesa
+S0303,2026-03-14,Nyeri,Bar soap,Household,1,130,165,M-Pesa
+S0304,2026-12-21,Nyeri,Cooking oil 1L,Food,12,260,310,M-Pesa
+S0305,2026-02-03,Nairobi,Maize flour 2kg,Food,4,160,190,Cash
+S0306,2026-07-16,Nyeri,Sugar 1kg,Food,4,150,175,M-Pesa
+S0307,2026-02-27,Nyeri,Milk 500ml,Drinks,1,52,65,Cash
+S0308,2026-11-20,Nairobi,Sugar 1kg,Food,8,150,175,M-Pesa
+S0309,2026-02-20,Nyeri,Cooking oil 1L,Food,5,260,310,M-Pesa
+S0310,2026-08-05,Nairobi,Bar soap,Household,1,130,165,M-Pesa
+S0311,2026-05-25,Nyeri,Soda 500ml,Drinks,12,55,70,M-Pesa
+S0312,2026-11-05,Nairobi,Bar soap,Household,5,130,165,Cash
+S0313,2026-07-31,Nyeri,Maize flour 2kg,Food,7,160,190,Cash
+S0314,2026-06-27,Nairobi,Sugar 1kg,Food,12,150,175,M-Pesa
+S0315,2026-02-16,Nairobi,Milk 500ml,Drinks,3,52,65,M-Pesa
+S0316,2026-09-26,Nyeri,Maize flour 2kg,Food,5,160,190,M-Pesa
+S0317,2026-06-28,Nairobi,Maize flour 2kg,Food,2,160,190,M-Pesa
+S0318,2026-09-11,Nairobi,Cooking oil 1L,Food,9,260,310,M-Pesa
+S0319,2026-05-26,Nyeri,Cooking oil 1L,Food,12,260,310,
+S0320,2026-03-26,Nyeri,Exercise book,Stationery,11,35,50,M-Pesa
+S0321,2026-12-23,Nyeri,Exercise book,Stationery,11,35,50,M-Pesa
+S0322,2026-02-18,Nairobi,Bar soap,Household,7,130,165,Cash
+S0323,2026-08-05,Nyeri,Sugar 1kg,Food,6,150,175,M-Pesa
+S0324,2026-05-15,Nairobi,Soda 500ml,Drinks,9,55,70,Cash
+S0325,2026-07-14,Nyeri,Cooking oil 1L,Food,8,260,310,M-Pesa
+S0326,2026-06-28,Nairobi,Maize flour 2kg,Food,9,160,190,M-Pesa
+S0327,2026-12-05,NYERI,Exercise book,Stationery,3,35,50,M-Pesa
+S0328,2026-12-19,Nairobi,Exercise book,Stationery,10,35,50,M-Pesa
+S0329,2026-06-21,Nairobi,Cooking oil 1L,Food,11,260,310,Cash
+S0330,2026-09-17,Nyeri,Milk 500ml,Drinks,5,52,65,M-Pesa
+S0330,2026-09-17,Nyeri,Milk 500ml,Drinks,5,52,65,M-Pesa
+S0331,2026-03-21,Nyeri,Cooking oil 1L,Food,12,260,310,M-Pesa
+S0332,2026-03-24,Nyeri,Bar soap,Household,6,130,165,M-Pesa
+S0333,2026-02-22,Nyeri,Soda 500ml,Drinks,11,55,70,M-Pesa
+S0334,2026-07-16,Nyeri,Milk 500ml,Drinks,3,52,65,M-Pesa
+S0335,2026-08-11,Nairobi,Soda 500ml,Drinks,4,55,70,M-Pesa
+S0335,2026-08-11,Nairobi,Soda 500ml,Drinks,4,55,70,M-Pesa
+S0336,2026-05-24,Nyeri,Sugar 1kg,Food,7,150,175,M-Pesa
+S0337,2026-01-07,Nairobi,Maize flour 2kg,Food,7,160,190,Cash
+S0338,2026-09-14,Nairobi,Milk 500ml,Drinks,8,52,65,M-Pesa
+S0339,2026-05-12,Nairobi,Cooking oil 1L,Food,1,260,310,Cash
+S0340,2026-08-09,Nairobi,Milk 500ml,Drinks,4,52,65,Cash
+S0341,2026-12-14,Nyeri,Milk 500ml,Drinks,11,52,65,M-Pesa
+S0342,2026-08-10,Nairobi,Exercise book,Stationery,5,35,50,Cash
+S0343,2026-08-03,Nyeri,Sugar 1kg,Food,7,150,175,Cash
+S0344,2026-05-09,Nairobi,Cooking oil 1L,Food,8,260,310,M-Pesa
+S0345,2026-11-15,Nairobi,Maize flour 2kg,Food,9,160,190,Cash
+S0346,2026-12-02,Nairobi,Cooking oil 1L,Food,1,260,310,M-Pesa
+S0347,2026-02-24,Nyeri,Exercise book,Stationery,5,35,50,Cash
+S0348,2026-03-24,Nyeri,Milk 500ml,Drinks,9,52,65,M-Pesa
+S0349,2026-10-22,nairobi,Sugar 1kg,Food,9,150,175,M-Pesa
+S0350,2026-09-20,Nyeri,Exercise book,Stationery,11,35,50,M-Pesa
+S0351,2026-07-30,Nairobi,Bar soap,Household,4,130,165,Cash
+S0352,2026-07-20,Nyeri,Cooking oil 1L,Food,12,260,310,Cash
+S0353,2026-11-23,Nyeri,Bar soap,Household,5,130,165,M-Pesa
+S0354,2026-07-24,nairobi,Detergent 500g,Household,1,140,180,M-Pesa
+S0355,2026-08-04,Nairobi,Detergent 500g,Household,10,140,180,M-Pesa
+S0356,2026-04-25,Nairobi,Sugar 1kg,Food,12,150,175,M-Pesa
+S0357,2026-07-20,Nairobi,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0358,2026-02-05,nairobi,Cooking oil 1L,Food,8,260,310,Cash
+S0359,2026-03-16,Nairobi,Milk 500ml,Drinks,11,52,65,Cash
+S0360,2026-08-28,Nairobi,Detergent 500g,Household,9,140,180,
+S0361,2026-08-29,Nairobi,Cooking oil 1L,Food,4,260,310,M-Pesa
+S0362,2026-12-18,Nairobi,Detergent 500g,Household,7,140,180,Cash
+S0363,2026-09-04,Nyeri,Cooking oil 1L,Food,12,260,310,M-Pesa
+S0364,2026-05-06,Nairobi,Bar soap,Household,6,130,165,M-Pesa
+S0365,2026-08-08,Nyeri,Exercise book,Stationery,11,35,50,M-Pesa
+S0366,2026-06-05,Nairobi,Cooking oil 1L,Food,1,260,310,M-Pesa
+S0367,2026-03-13,Nairobi,Bar soap,Household,11,130,165,Cash
+S0368,2026-12-03,Nyeri,Maize flour 2kg,Food,4,160,190,M-Pesa
+S0369,2026-05-09,Nyeri,Soda 500ml,Drinks,10,55,70,M-Pesa
+S0370,2026-04-06,Nairobi,Milk 500ml,Drinks,6,52,65,M-Pesa
+S0371,2026-07-26,Nyeri,Milk 500ml,Drinks,10,52,65,Cash
+S0372,2026-12-09,Nairobi,Sugar 1kg,Food,4,150,175,M-Pesa
+S0373,2026-09-29,Nyeri,Milk 500ml,Drinks,12,52,65,M-Pesa
+S0374,2026-10-12,Nyeri,Sugar 1kg,Food,5,150,175,M-Pesa
+S0375,2026-03-13,Nairobi,Milk 500ml,Drinks,8,52,65,Cash
+S0376,2026-09-05,Nairobi,Maize flour 2kg,Food,3,160,190,Cash
+S0377,2026-05-07,Nairobi,Exercise book,Stationery,3,35,50,Cash
+S0378,2026-03-24,Nairobi,Maize flour 2kg,Food,8,160,190,Cash
+S0379,2026-12-07,Nairobi,Exercise book,Stationery,8,35,50,M-Pesa
+S0380,2026-08-03,Nyeri,Detergent 500g,Household,3,140,180,Cash
+S0381,2026-11-22,Nyeri,Bar soap,Household,1,130,165,Cash
+S0382,2026-12-16,Nairobi,Maize flour 2kg,Food,2,160,190,Cash
+S0383,2026-09-06,Nyeri,Exercise book,Stationery,1,35,50,M-Pesa
+S0384,2026-11-17,Nyeri,Detergent 500g,Household,6,140,180,M-Pesa
+S0385,2026-06-24,Nairobi,Bar soap,Household,9,130,165,Cash
+S0386,2026-05-26,Nairobi,Milk 500ml,Drinks,6,52,65,M-Pesa
+S0387,2026-10-11,Nyeri,Soda 500ml,Drinks,5,55,70,M-Pesa
+S0388,2026-09-10,Nairobi,Bar soap,Household,6,130,165,Cash
+S0389,2026-09-17,Nairobi,Soda 500ml,Drinks,4,55,70,Cash
+S0390,2026-03-02,Nairobi,Exercise book,Stationery,4,35,50,M-Pesa
+S0391,2026-03-07,Nyeri,Soda 500ml,Drinks,1,55,70,M-Pesa
+S0392,2026-10-07,Nyeri,Detergent 500g,Household,7,140,180,M-Pesa
+S0393,2026-01-04,Nyeri,Sugar 1kg,Food,4,150,175,M-Pesa
+S0394,2026-09-14,Nairobi,Maize flour 2kg,Food,10,160,190,M-Pesa
+S0395,2026-04-19,Nyeri,Sugar 1kg,Food,11,150,175,Cash
+S0396,2026-11-17,Nyeri,Exercise book,Stationery,2,35,50,Cash
+S0397,2026-01-19,Nairobi,Cooking oil 1L,Food,2,260,310,Cash
+S0398,2026-07-08,Nyeri,Maize flour 2kg,Food,5,160,190,Cash
+S0399,2026-06-04,Nyeri,Soda 500ml,Drinks,7,55,70,M-Pesa
+S0400,2026-01-11,Nairobi,Bar soap,Household,10,130,165,Cash
+S0401,2026-09-12,Nyeri,Maize flour 2kg,Food,2,160,190,M-Pesa
+S0402,2026-08-17,Nyeri,Detergent 500g,Household,1,140,180,Cash
+S0403,2026-11-01,Nyeri,Detergent 500g,Household,8,140,180,M-Pesa
+S0404,2026-02-12,NYERI,Sugar 1kg,Food,4,150,175,M-Pesa
+S0405,2026-08-07,Nyeri,Maize flour 2kg,Food,1,160,190,Cash
+S0405,2026-08-07,Nyeri,Maize flour 2kg,Food,1,160,190,Cash
+S0406,2026-02-15,Nyeri,Sugar 1kg,Food,2,150,175,M-Pesa
+S0407,2026-01-10,Nairobi,Exercise book,Stationery,12,35,50,Cash
+S0408,2026-08-19,Nyeri,Milk 500ml,Drinks,1,52,65,M-Pesa
+S0409,2026-02-13,Nairobi,Cooking oil 1L,Food,11,260,310,Cash
+S0410,2026-08-24,Nairobi,Exercise book,Stationery,1,35,50,Cash
+S0411,2026-01-06,Nyeri,Maize flour 2kg,Food,1,160,190,Cash
+S0412,2026-07-19,Nairobi,Sugar 1kg,Food,5,150,175,Cash
+S0413,2026-09-07,Nyeri,Cooking oil 1L,Food,6,260,310,M-Pesa
+S0414,2026-08-29,Nyeri,Exercise book,Stationery,3,35,50,M-Pesa
+S0415,2026-11-27,Nyeri,Bar soap,Household,11,130,165,M-Pesa
+S0416,2026-07-17,Nairobi,Exercise book,Stationery,5,35,50,Cash
+S0416,2026-07-17,Nairobi,Exercise book,Stationery,5,35,50,Cash
+S0417,2026-05-30,Nairobi,Bar soap,Household,1,130,165,Cash
+S0418,2026-11-07,Nyeri,Bar soap,Household,3,130,165,Cash
+S0419,2026-10-27,Nairobi,Soda 500ml,Drinks,4,55,70,M-Pesa
+S0420,2026-12-17,Nairobi,Detergent 500g,Household,10,140,180,M-Pesa
+S0421,2026-05-26,Nyeri,Exercise book,Stationery,6,35,50,M-Pesa
+S0422,2026-08-05,Nyeri,Soda 500ml,Drinks,10,55,70,
+S0423,2026-03-14,Nyeri,Soda 500ml,Drinks,5,55,70,Cash
+S0424,2026-06-27,Nyeri,Exercise book,Stationery,9,35,50,Cash
+S0425,2026-07-15,Nyeri,Exercise book,Stationery,12,35,50,M-Pesa
+S0426,2026-11-07,Nyeri,Soda 500ml,Drinks,11,55,70,M-Pesa
+S0427,2026-12-29,Nyeri,Exercise book,Stationery,5,35,50,Cash
+S0428,2026-07-17,Nairobi ,Maize flour 2kg,Food,9,160,190,M-Pesa
+S0429,2026-02-02,Nyeri,Bar soap,Household,7,130,165,Cash
+S0430,2026-09-25,Nairobi,Soda 500ml,Drinks,8,55,70,Cash
+S0431,2026-04-07,Nyeri,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0432,2026-12-25,Nairobi,Cooking oil 1L,Food,6,260,310,Cash
+S0433,2026-07-26,Nyeri,Bar soap,Household,4,130,165,M-Pesa
+S0434,2026-07-11,Nyeri,Exercise book,Stationery,6,35,50,Cash
+S0435,2026-02-11,Nairobi ,Exercise book,Stationery,6,35,50,Cash
+S0436,2026-06-26,Nairobi,Maize flour 2kg,Food,9,160,190,Cash
+S0437,2026-02-18,Nyeri,Maize flour 2kg,Food,4,160,190,Cash
+S0438,2026-10-28,Nyeri,Exercise book,Stationery,5,35,50,M-Pesa
+S0439,2026-02-19,Nairobi,Detergent 500g,Household,10,140,180,Cash
+S0440,2026-05-11,Nyeri,Cooking oil 1L,Food,6,260,310,M-Pesa
+S0441,2026-07-13,Nyeri,Cooking oil 1L,Food,1,260,310,M-Pesa
+S0442,2026-10-13,Nairobi,Maize flour 2kg,Food,12,160,190,M-Pesa
+S0443,2026-02-02,Nairobi,Exercise book,Stationery,2,35,50,Cash
+S0444,2026-05-12,Nairobi,Sugar 1kg,Food,10,150,175,M-Pesa
+S0445,2026-12-09,Nairobi,Sugar 1kg,Food,3,150,175,M-Pesa
+S0446,2026-07-09,Nyeri,Cooking oil 1L,Food,12,260,310,M-Pesa
+S0447,2026-01-20,Nairobi,Cooking oil 1L,Food,6,260,310,M-Pesa
+S0447,2026-01-20,Nairobi,Cooking oil 1L,Food,6,260,310,M-Pesa
+S0448,2026-01-25,Nairobi,Maize flour 2kg,Food,9,160,190,Cash
+S0449,2026-01-29,Nyeri,Exercise book,Stationery,3,35,50,M-Pesa
+S0450,2026-04-12,Nairobi,Maize flour 2kg,Food,10,160,190,Cash
+S0451,2026-12-01,Nyeri,Exercise book,Stationery,8,35,50,M-Pesa
+S0452,2026-05-12,Nairobi,Bar soap,Household,2,130,165,M-Pesa
+S0453,2026-07-14,Nyeri,Exercise book,Stationery,8,35,50,M-Pesa
+S0454,2026-12-13,NYERI,Cooking oil 1L,Food,8,260,310,Cash
+S0455,2026-01-19,Nyeri,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0456,2026-03-13,Nairobi,Bar soap,Household,2,130,165,
+S0456,2026-03-13,Nairobi,Bar soap,Household,2,130,165,
+S0457,2026-11-18,Nyeri,Maize flour 2kg,Food,8,160,190,M-Pesa
+S0458,2026-04-30,Nairobi,Bar soap,Household,2,130,165,Cash
+S0459,2026-03-15,Nairobi,Bar soap,Household,4,130,165,Cash
+S0460,2026-04-03,Nairobi,Maize flour 2kg,Food,9,160,190,M-Pesa
+S0461,2026-03-18,Nairobi,Exercise book,Stationery,7,35,50,M-Pesa
+S0462,2026-03-21,Nyeri,Milk 500ml,Drinks,5,52,65,Cash
+S0463,2026-06-21,Nyeri,Soda 500ml,Drinks,5,55,70,M-Pesa
+S0464,2026-06-12,nairobi,Sugar 1kg,Food,8,150,175,M-Pesa
+S0465,2026-09-20,Nyeri,Cooking oil 1L,Food,11,260,310,Cash
+S0466,2026-10-14,Nairobi,Milk 500ml,Drinks,5,52,65,M-Pesa
+S0467,2026-04-14,Nairobi,Soda 500ml,Drinks,7,55,70,M-Pesa
+S0468,2026-05-02,Nyeri,Milk 500ml,Drinks,7,52,65,M-Pesa
+S0469,2026-03-25,Nyeri,Detergent 500g,Household,12,140,180,M-Pesa
+S0470,2026-11-24,Nyeri,Cooking oil 1L,Food,8,260,310,Cash
+S0471,2026-09-19,Nyeri,Bar soap,Household,8,130,165,M-Pesa
+S0472,2026-04-06,Nairobi,Soda 500ml,Drinks,7,55,70,M-Pesa
+S0473,2026-04-22,Nairobi,Detergent 500g,Household,10,140,180,M-Pesa
+S0474,2026-04-03,Nyeri,Cooking oil 1L,Food,12,260,310,M-Pesa
+S0475,2026-11-04,Nyeri,Milk 500ml,Drinks,2,52,65,Cash
+S0476,2026-05-21,Nyeri,Exercise book,Stationery,4,35,50,M-Pesa
+S0477,2026-10-26,Nairobi,Milk 500ml,Drinks,4,52,65,M-Pesa
+S0478,2026-12-21,Nairobi,Sugar 1kg,Food,12,150,175,M-Pesa
+S0479,2026-06-21,Nairobi,Bar soap,Household,11,130,165,M-Pesa
+S0480,2026-01-08,Nairobi,Sugar 1kg,Food,8,150,175,M-Pesa
+S0481,2026-05-08,Nyeri,Soda 500ml,Drinks,10,55,70,M-Pesa
+S0482,2026-03-25,Nairobi,Maize flour 2kg,Food,10,160,190,Cash
+S0483,2026-07-02,Nairobi,Maize flour 2kg,Food,9,160,190,M-Pesa
+S0484,2026-07-02,Nyeri,Sugar 1kg,Food,6,150,175,Cash
+S0485,2026-10-23,Nyeri,Detergent 500g,Household,5,140,180,M-Pesa
+S0486,2026-08-17,Nyeri,Exercise book,Stationery,9,35,50,Cash
+S0487,2026-01-11,Nyeri,Cooking oil 1L,Food,2,260,310,M-Pesa
+S0488,2026-03-27,Nyeri,Cooking oil 1L,Food,5,260,310,M-Pesa
+S0489,2026-01-10,Nyeri,Maize flour 2kg,Food,12,160,190,Cash
+S0490,2026-05-14,Nyeri,Milk 500ml,Drinks,10,52,65,Cash
+S0491,2026-09-25,Nyeri,Exercise book,Stationery,12,35,50,M-Pesa
+S0492,2026-06-29,Nyeri,Sugar 1kg,Food,12,150,175,M-Pesa
+S0493,2026-05-20,Nyeri,Maize flour 2kg,Food,8,160,190,M-Pesa
+S0494,2026-02-26,Nyeri,Soda 500ml,Drinks,2,55,70,M-Pesa
+S0495,2026-10-05,Nyeri,Cooking oil 1L,Food,4,260,310,
+S0496,2026-07-23,Nyeri,Exercise book,Stationery,1,35,50,Cash
+S0497,2026-12-22,Nairobi,Detergent 500g,Household,10,140,180,Cash
+S0498,2026-07-22,Nyeri,Maize flour 2kg,Food,6,160,190,M-Pesa
+S0499,2026-05-04,Nairobi,Detergent 500g,Household,12,140,180,
+S0500,2026-07-25,Nyeri,Bar soap,Household,6,130,165,Cash
+S0501,2026-12-15,Nairobi,Cooking oil 1L,Food,4,260,310,M-Pesa
+S0502,2026-07-06,Nyeri,Maize flour 2kg,Food,9,160,190,M-Pesa
+S0503,2026-06-16,Nairobi,Sugar 1kg,Food,4,150,175,Cash
+S0504,2026-04-26,Nyeri,Maize flour 2kg,Food,7,160,190,M-Pesa
+S0505,2026-11-21,Nyeri,Exercise book,Stationery,1,35,50,M-Pesa
+S0506,2026-12-14,Nairobi,Soda 500ml,Drinks,11,55,70,Cash
+S0507,2026-11-15,Nyeri,Maize flour 2kg,Food,5,160,190,M-Pesa
+S0508,2026-08-11,Nyeri,Maize flour 2kg,Food,1,160,190,M-Pesa
+S0509,2026-06-06,Nairobi,Sugar 1kg,Food,11,150,175,M-Pesa
+S0510,2026-01-31,Nairobi,Sugar 1kg,Food,2,150,175,M-Pesa
+S0510,2026-01-31,Nairobi,Sugar 1kg,Food,2,150,175,M-Pesa
+S0511,2026-08-14,Nyeri,Cooking oil 1L,Food,9,260,310,M-Pesa
+S0512,2026-07-28,Nairobi,Soda 500ml,Drinks,5,55,70,M-Pesa
+S0513,2026-10-07,Nairobi,Sugar 1kg,Food,8,150,175,Cash
+S0514,2026-11-29,Nairobi,Milk 500ml,Drinks,4,52,65,Cash
+S0515,2026-08-24,Nairobi,Bar soap,Household,10,130,165,M-Pesa
+S0516,2026-06-08,nairobi,Exercise book,Stationery,4,35,50,M-Pesa
+S0517,2026-04-07,Nairobi,Milk 500ml,Drinks,10,52,65,M-Pesa
+S0518,2026-06-30,Nyeri,Maize flour 2kg,Food,4,160,190,M-Pesa
+S0519,2026-09-09,Nairobi,Bar soap,Household,5,130,165,M-Pesa
+S0520,2026-01-30,Nyeri,Soda 500ml,Drinks,3,55,70,Cash
+S0521,2026-11-07,NYERI,Sugar 1kg,Food,8,150,175,Cash
+S0522,2026-09-22,Nairobi,Maize flour 2kg,Food,8,160,190,M-Pesa
+S0523,2026-09-24,Nyeri,Sugar 1kg,Food,11,150,175,Cash
+S0524,2026-08-02,Nairobi,Cooking oil 1L,Food,11,260,310,M-Pesa
+S0525,2026-12-12,Nyeri,Cooking oil 1L,Food,10,260,310,Cash
+S0526,2026-09-23,Nyeri,Soda 500ml,Drinks,12,55,70,Cash
+S0527,2026-05-18,Nyeri,Exercise book,Stationery,7,35,50,M-Pesa
+S0528,2026-07-30,Nyeri,Maize flour 2kg,Food,8,160,190,
+S0529,2026-08-02,Nairobi,Cooking oil 1L,Food,10,260,310,Cash
+S0530,2026-07-14,Nairobi,Sugar 1kg,Food,12,150,175,M-Pesa
+S0531,2026-06-30,Nairobi,Soda 500ml,Drinks,6,55,70,M-Pesa
+S0532,2026-11-28,Nairobi,Detergent 500g,Household,1,140,180,Cash
+S0533,2026-07-14,Nairobi,Exercise book,Stationery,5,35,50,M-Pesa
+S0534,2026-03-16,Nairobi,Soda 500ml,Drinks,10,55,70,M-Pesa
+S0535,2026-02-15,Nairobi,Milk 500ml,Drinks,6,52,65,Cash
+S0536,2026-06-16,Nyeri,Milk 500ml,Drinks,7,52,65,M-Pesa
+S0537,2026-01-25,Nairobi,Maize flour 2kg,Food,10,160,190,M-Pesa
+S0538,2026-10-02,Nairobi,Soda 500ml,Drinks,9,55,70,Cash
+S0539,2026-09-22,Nairobi,Detergent 500g,Household,7,140,180,M-Pesa
+S0540,2026-01-21,nairobi,Bar soap,Household,8,130,165,M-Pesa
+S0541,2026-09-26,Nyeri,Sugar 1kg,Food,2,150,175,M-Pesa
+S0542,2026-09-14,Nairobi,Bar soap,Household,11,130,165,Cash
+S0543,2026-04-07,Nairobi,Cooking oil 1L,Food,8,260,310,M-Pesa
+S0544,2026-11-16,Nairobi,Exercise book,Stationery,12,35,50,Cash
+S0545,2026-03-29,Nairobi,Sugar 1kg,Food,6,150,175,M-Pesa
+S0546,2026-06-09,Nyeri,Sugar 1kg,Food,2,150,175,Cash
+S0547,2026-12-20,Nairobi,Soda 500ml,Drinks,9,55,70,M-Pesa
+S0548,2026-09-26,Nairobi,Cooking oil 1L,Food,9,260,310,M-Pesa
+S0549,2026-07-31,Nyeri,Milk 500ml,Drinks,1,52,65,Cash
+S0549,2026-07-31,Nyeri,Milk 500ml,Drinks,1,52,65,Cash
+S0550,2026-06-30,Nyeri,Sugar 1kg,Food,12,150,175,M-Pesa
+S0551,2026-01-02,Nairobi,Maize flour 2kg,Food,12,160,190,Cash
+S0552,2026-06-05,Nairobi,Maize flour 2kg,Food,2,160,190,Cash
+S0553,2026-12-09,Nyeri,Maize flour 2kg,Food,4,160,190,M-Pesa
+S0554,2026-10-11,Nairobi,Exercise book,Stationery,11,35,50,Cash
+S0555,2026-10-22,Nyeri,Cooking oil 1L,Food,7,260,310,Cash
+S0556,2026-03-16,Nyeri,Sugar 1kg,Food,9,150,175,Cash
+S0557,2026-01-15,Nyeri,Sugar 1kg,Food,2,150,175,M-Pesa
+S0558,2026-08-28,Nairobi,Exercise book,Stationery,1,35,50,Cash
+S0559,2026-12-17,Nairobi,Maize flour 2kg,Food,3,160,190,Cash
+S0560,2026-07-01,Nairobi,Milk 500ml,Drinks,3,52,65,M-Pesa
+S0561,2026-11-18,Nyeri,Soda 500ml,Drinks,10,55,70,M-Pesa
+S0562,2026-04-09,Nairobi,Bar soap,Household,10,130,165,M-Pesa
+S0563,2026-01-28,Nyeri,Maize flour 2kg,Food,7,160,190,Cash
+S0564,2026-08-14,Nyeri,Maize flour 2kg,Food,10,160,190,M-Pesa
+S0565,2026-04-25,Nyeri,Milk 500ml,Drinks,3,52,65,Cash
+S0566,2026-06-11,Nyeri,Cooking oil 1L,Food,8,260,310,M-Pesa
+S0567,2026-11-05,Nairobi,Detergent 500g,Household,8,140,180,M-Pesa
+S0568,2026-12-13,Nairobi,Milk 500ml,Drinks,11,52,65,Cash
+S0569,2026-07-31,Nairobi,Milk 500ml,Drinks,7,52,65,Cash
+S0570,2026-01-12,Nyeri,Exercise book,Stationery,2,35,50,M-Pesa
+S0571,2026-07-03,Nairobi,Cooking oil 1L,Food,3,260,310,M-Pesa
+S0572,2026-07-22,Nairobi,Soda 500ml,Drinks,2,55,70,M-Pesa
+S0573,2026-06-21,Nairobi,Detergent 500g,Household,11,140,180,M-Pesa
+S0574,2026-08-05,Nairobi,Sugar 1kg,Food,9,150,175,M-Pesa
+S0575,2026-04-08,Nairobi,Detergent 500g,Household,5,140,180,M-Pesa
+S0576,2026-08-12,Nyeri,Milk 500ml,Drinks,5,52,65,Cash
+S0577,2026-06-24,Nyeri,Maize flour 2kg,Food,4,160,190,Cash
+S0578,2026-02-17,Nyeri,Cooking oil 1L,Food,5,260,310,Cash
+S0579,2026-10-12,Nairobi,Cooking oil 1L,Food,8,260,310,M-Pesa
+S0580,2026-07-08,Nairobi,Cooking oil 1L,Food,4,260,310,Cash
+S0581,2026-07-12,Nyeri,Detergent 500g,Household,5,140,180,M-Pesa
+S0582,2026-04-27,Nairobi,Milk 500ml,Drinks,11,52,65,M-Pesa
+S0583,2026-11-02,Nairobi,Soda 500ml,Drinks,10,55,70,M-Pesa
+S0584,2026-07-26,Nyeri,Milk 500ml,Drinks,3,52,65,M-Pesa
+S0585,2026-10-05,Nairobi,Sugar 1kg,Food,12,150,175,M-Pesa
+S0586,2026-12-03,Nyeri,Maize flour 2kg,Food,5,160,190,M-Pesa
+S0587,2026-12-30,Nyeri,Detergent 500g,Household,12,140,180,M-Pesa
+S0588,2026-06-14,Nyeri,Milk 500ml,Drinks,11,52,65,M-Pesa
+S0589,2026-10-15,Nairobi,Sugar 1kg,Food,9,150,175,M-Pesa
+S0590,2026-02-03,Nairobi,Milk 500ml,Drinks,2,52,65,M-Pesa
+S0591,2026-03-06,Nairobi,Soda 500ml,Drinks,5,55,70,M-Pesa
+S0592,2026-08-26,Nyeri,Detergent 500g,Household,5,140,180,M-Pesa
+S0593,2026-07-07,Nairobi,Maize flour 2kg,Food,7,160,190,M-Pesa
+S0594,2026-05-08,Nairobi,Exercise book,Stationery,6,35,50,Cash
+S0595,2026-04-04,Nairobi,Sugar 1kg,Food,2,150,175,M-Pesa
+S0596,2026-12-13,Nyeri,Milk 500ml,Drinks,7,52,65,M-Pesa
+S0597,2026-08-09,Nyeri,Cooking oil 1L,Food,5,260,310,M-Pesa
+S0598,2026-01-21,Nairobi,Detergent 500g,Household,11,140,180,Cash
+S0599,2026-10-17,Nyeri,Cooking oil 1L,Food,10,260,310,M-Pesa
+S0600,2026-08-11,nairobi,Soda 500ml,Drinks,1,55,70,M-Pesa
